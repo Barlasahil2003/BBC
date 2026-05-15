@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - Bajrang Boys Club</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* PAGE TITLE */
+.gallery-title {
+    text-align: center;
+    margin: 20px;
+    font-size: 2rem;
+}
+
+/* SEARCH BOX */
+.gallery-search {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.gallery-search input {
+    padding: 10px;
+    width: 250px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* GALLERY GRID */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 15px;
+    padding: 0 20px;
+}
+
+/* ITEM */
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+/* IMAGE */
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+/* HOVER EFFECT */
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* DOWNLOAD BUTTON */
+.download-btn {
+    position: absolute;
+    bottom: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff6a00;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 12px;
+    opacity: 0;
+    transition: 0.3s;
+}
+
+.gallery-item:hover .download-btn {
+    opacity: 1;
+}
+
+</style>
+</head>
+<script>
+// OPEN LIGHTBOX
+function openLightbox(src) {
+    document.getElementById("lightbox").style.display = "flex";
+    document.getElementById("lightbox-img").src = src;
+    document.getElementById("downloadBtn").href = src;
+}
+
+// CLOSE LIGHTBOX
+function closeLightbox() {
+    document.getElementById("lightbox").style.display = "none";
+}
+</script>
+
+<body>
+
+<h2 class="gallery-title">Full Gallery</h2>
+
+<!-- SEARCH -->
+<div class="gallery-search">
+    <input type="text" id="gallerySearch" placeholder="Search images..." onkeyup="searchGallery()">
+</div>
+
+<!-- GALLERY -->
+<div class="gallery-grid">
+
+    <div class="gallery-item">
+    <img src="pic1.jpeg" onclick="openLightbox(this.src)">
+    </div>
+
+    <div class="gallery-item">
+    <img src="pic2.jpeg" onclick="openLightbox(this.src)">
+    </div>
+
+    <div class="gallery-item">
+    <img src="pic3.jpeg" onclick="openLightbox(this.src)">
+    </div>
+
+    <div class="gallery-item">
+    <img src="pic4.jpeg" onclick="openLightbox(this.src)">
+    </div>
+
+    <div class="gallery-item">
+    <img src="pic5.jpeg" onclick="openLightbox(this.src)">
+    </div>
+
+    <div class="gallery-item">
+    <img src="pic6.jpeg" onclick="openLightbox(this.src)">
+    </div>
+    
+
+</div>
+
+<!-- SCRIPT -->
+<script>
+function searchGallery() {
+    let input = document.getElementById("gallerySearch").value.toLowerCase();
+    let items = document.querySelectorAll(".gallery-item");
+
+    items.forEach(item => {
+        let img = item.querySelector("img").src.toLowerCase();
+
+        if (img.includes(input)) {
+            item.style.display = "block";
+        } else {
+            item.style.display = "none";
+        }
+    });
+}
+</script>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="lightbox">
+    <span class="close-lightbox" onclick="closeLightbox()">×</span>
+    <img id="lightbox-img">
+    <a id="downloadBtn" download class="download-btn">Download</a>
+</div>
+
+</body>
+</html>

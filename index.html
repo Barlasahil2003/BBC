@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bajrang Boys Club</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="announcement-bar">
+    <p>📢 Ganesh Chaturthi Celebrations Start from Sept 10 | 🎉 Sports Tournament Registration Open | 🏆 Cultural Night on Sunday</p>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo-container">
+        <img src="logo.png" class="nav-logo">
+        <h2>Bajrang Boys Club</h2>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#activities">Activities</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#" onclick="openPopup()">Members</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+    </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero">
+    <div>
+        <h1>Experience Power & Unity</h1>
+        <p>Celebrating Tradition with a Modern Spirit</p>
+    </div>
+</header>
+
+
+<section id="leaders" class="section-padding">
+    <h2 class="section-title">Our Leadership</h2>
+
+    <div class="leader-grid">
+
+        <div class="leader-card">
+            <img src="president.jpg" alt="President">
+            <h3>T SURESH</h3>
+            <p>President</p>
+        </div>
+
+        <div class="leader-card">
+            <img src="pic1.jpeg" alt="Vice President">
+            <h3>JAI RAM</h3>
+            <p>Vice President</p>
+        </div>
+
+        <div class="leader-card">
+            <img src="secretary.jpg" alt="Secretary">
+            <h3>B SAGAR</h3>
+            <p>Secretary</p>
+        </div>
+
+        <div class="leader-card">
+            <img src="cashier.jpg" alt="Cashier">
+            <h3>B VENKATESH</h3>
+            <p>Cashier</p>
+        </div>
+
+    </div>
+</section>
+
+<div style="text-align:center; margin-top:30px;">
+<button class="btn-primary" onclick="openPopup()">
+            View Full Members
+    </button>
+</div>
+
+<!--<div id="memberList" class="member-list">
+    <p>Rahul</p>
+    <p>Suresh</p>
+    <p>Venkatesh</p>
+    <p>Ravi</p>
+    <p>Subbu</p>
+</div> -->
+
+<section id="announcements" class="section-padding">
+    <h2 class="section-title">Latest Announcements</h2>
+
+    <div class="announcement-grid">
+
+
+        <div class="announcement-card"
+        onclick="window.location.href='ganesh.html'">
+            <h3>Ganesh Chaturthi 2025</h3>
+            <p>Grand celebrations starting from September 10.</p>
+        </div>
+
+        <div class="announcement-card"
+        onclick="window.location.href='sports.html'">
+            <h3>Sports Tournament</h3>
+            <p>Registrations are now open for indoor games.</p>
+        </div>
+
+        <div class="announcement-card"
+        onclick="window.location.href='cultural.html'">
+            <h3>Cultural Night</h3>
+            <p>Join us for music, dance and drama events.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACTIVITIES -->
+<section id="activities" class="section-padding">
+    <h2 class="section-title">Our Activities</h2>
+
+    <div class="card-grid">
+
+        <div class="card" onclick="showButton(this, 'sports.html')">
+            <i class="fas fa-running card-icon"></i>
+            <h3>Sports</h3>
+            <p>Indoor games and tournaments.</p>
+            <button class="view-btn">View Events</button>
+        </div>
+
+        <div class="card" onclick="showButton(this, 'culturals.html')">
+            <i class="fas fa-music card-icon"></i>
+            <h3>Culturals</h3>
+            <p>Dance, drama, music events.</p>
+            <button class="view-btn">View Events</button>
+        </div>
+
+        <div class="card" onclick="showButton(this, 'puja.html')">
+            <i class="fas fa-om card-icon"></i>
+            <h3>Puja & Devotion</h3>
+            <p>Ganesh Chaturthi celebrations.</p>
+            <button class="view-btn">View Events</button>
+        </div>
+
+    </div>
+</section>
+
+<!--gallery section-->
+<section id="gallery" class="section-padding">
+    <h2 class="section-title">Gallery Highlights</h2>
+
+    <div class="gallery-grid">
+
+        <div class="gallery-item">
+            <img src="g1.jpg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="g2.jpg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="g3.jpg">
+        </div>
+
+        <div class="gallery-item">
+            <img src="g4.jpg">
+        </div>
+
+    </div>
+
+    <!-- VIEW MORE BUTTON -->
+    <div style="text-align:center; margin-top:20px;">
+        <a href="gallery.html" class="btn-primary">View Full Gallery</a>
+    </div>
+</section>
+
+<section id="contact" class="section-padding">
+
+    <h2 class="section-title">
+        Enquiry Desk
+    </h2>
+
+    <div class="enquiry-container">
+
+        <!-- LEADING MEMBER -->
+        <div class="leader-contact-card">
+
+            <img src="president.jpg" alt="President">
+
+            <span class="role-badge president">
+                President
+            </span>
+
+            <h3>T SURESH</h3>
+
+            <p class="leader-desc">
+                Contact for event enquiries,
+                sponsorship details,
+                registrations and committee support.
+            </p>
+
+            <a href="tel:+919679519177"
+            class="call-btn">
+
+            📞 Call
+
+            </a>
+
+            <a href="https://wa.me/919679519177"
+            target="_blank"
+            class="whatsapp-btn">
+
+            💬 WhatsApp
+
+            </a>
+
+        </div>
+
+        <!-- ENQUIRY FORM -->
+
+        <div class="enquiry-form">
+
+            <h3>
+                Send Your Enquiry
+            </h3>
+
+<form id="enquiryForm">
+
+<input
+id="name"
+type="text"
+placeholder="Your Name"
+required>
+
+<input
+id="phone"
+type="tel"
+placeholder="Phone Number"
+required>
+
+<input
+id="address"
+type="text"
+placeholder="Address"
+required>
+
+<select id="type" required>
+
+<option value="" disabled selected>
+Select Enquiry Type
+</option>
+
+<option>Event Information</option>
+
+<option>Sponsorship</option>
+
+<option>Membership</option>
+
+<option>General Enquiry</option>
+
+</select>
+
+<textarea
+id="message"
+rows="5"
+placeholder="Enter details"
+required>
+</textarea>
+
+<button
+type="submit"
+class="send-btn">
+
+Submit Enquiry
+
+</button>
+
+</form>
+
+
+        </div>
+
+    </div>
+
+</section>
+
+<script type="module">
+
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+
+import {
+getFirestore,
+collection,
+addDoc
+}
+from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+
+
+const firebaseConfig = {
+  apiKey: "AIzaSyB_lI7ccEd2C-syDZ1rmHPeOBDzTJ9Mhsw",
+  authDomain: "bajrang-boys-club-ca84c.firebaseapp.com",
+  projectId: "bajrang-boys-club-ca84c",
+  storageBucket: "bajrang-boys-club-ca84c.firebasestorage.app",
+  messagingSenderId: "1039132434809",
+  appId: "1:1039132434809:web:b786bf964e3e52fdb04fa8"
+};
+
+
+
+const app = initializeApp(firebaseConfig);
+
+const db = getFirestore(app);
+
+
+
+document
+.getElementById("enquiryForm")
+
+.addEventListener(
+"submit",
+
+async(e)=>{
+
+e.preventDefault();
+
+try{
+
+await addDoc(
+collection(db,"enquiries"),
+
+{
+
+name:
+document.getElementById("name").value,
+
+phone:
+document.getElementById("phone").value,
+
+address:
+document.getElementById("address").value,
+
+type:
+document.getElementById("type").value,
+
+message:
+document.getElementById("message").value,
+
+time:new Date()
+
+}
+
+);
+
+alert(
+"Enquiry submitted successfully"
+);
+
+document
+.getElementById(
+"enquiryForm"
+).reset();
+
+}
+
+catch(error){
+
+console.log(error);
+
+alert(
+"Submission failed"
+);
+
+}
+
+});
+
+</script>
+
+<script src="script.js"></script>
+
+<!-- MEMBER POPUP -->
+<div id="memberPopup" class="popup">
+
+    <div class="popup-content">
+        <span class="close-btn" onclick="closePopup()">&times;</span>
+
+        <h2>Committee Members</h2>
+
+        <!-- SEARCH -->
+<div class="search-box">
+    <input type="text" id="searchInput"
+        placeholder="Search member..."
+        onkeyup="showSuggestions(); searchMembers()">
+
+    <button onclick="clearSearch()" class="clear-btn">✖</button>
+
+    <div id="suggestionBox" class="suggestions"></div>
+</div>
+
+        <!-- FILTER -->
+        <div class="filter-buttons">
+            <button onclick="filterMembers('all')">All</button>
+            <button onclick="filterMembers('president')">President</button>
+            <button onclick="filterMembers('member')">Members</button>
+            <button onclick="filterMembers('volunteer')">Volunteers</button>
+        </div>
+
+        <!-- MEMBERS -->
+        <div class="popup-list">
+
+        <div class="member-item" data-role="president">
+            <img src="m1.jpg">
+            <span class="role-badge president">President</span>
+            <h3>SURESH</h3>
+            <p class="phone">📞 9876543210</p>
+        </div>
+
+        <div class="member-item" data-role="cashier">
+            <img src="m1.jpg">
+            <span class="role-badge cashier">cashier</span>
+            <h3>SAGAR</h3>
+            <p class="phone">📞 9876543770</p>
+        </div>
+
+        <div class="member-item" data-role="Secretary">
+            <img src="m1.jpg">
+            <span class="role-badge Secretary">Secretary</span>
+            <h3>Rahul</h3>
+            <p class="phone">📞 9876543567</p>
+        </div>
+
+        <div class="member-item" data-role="president">
+            <img src="m1.jpg">
+            <span class="role-badge president">President</span>
+            <h3>Rahul</h3>
+            <p class="phone">📞 9876543210</p>
+        </div>
+
+        <div class="member-item" data-role="president">
+            <img src="m1.jpg">
+            <span class="role-badge president">President</span>
+            <h3>Rahul</h3>
+            <p class="phone">📞 9876543210</p>
+        </div>
+
+        <div class="member-item" data-role="president">
+            <img src="m1.jpg">
+            <span class="role-badge president">President</span>
+            <h3>Rahul</h3>
+            <p class="phone">📞 9876543210</p>
+        </div>
+
+            <div class="member-item" data-role="volunteer">
+                <img src="m3.jpg">
+                <h3>sahil</h3>
+                <p>📞 <a href="tel:9988776655">9679519177</a></p>
+                <a href="https://wa.me/919988776655" target="_blank">💬 WhatsApp</a>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
